@@ -1,5 +1,5 @@
 
-# Sevaarth - React Native Donation App
+# Server-Together- React Native Donation App
 
 This is a React Native (Expo) implementation of the Sevaarth Donation Android application.
 
