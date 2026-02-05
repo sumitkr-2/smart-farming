@@ -1,0 +1,3 @@
+- [x] Fix import in UpdatePasswordScreen.tsx: Replace '@react-native-firebase/auth' with auth from config and add EmailAuthProvider import
+- [x] Remove unused import in OrgProfileScreen.tsx
+- [x] Export Firebase auth functions from config/firebase.ts
